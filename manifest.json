@@ -1,12 +1,12 @@
 {
-  "name": "Thời khóa biểu",
-  "short_name": "TKB",
-  "description": "Kho lưu trữ ứng dụng cá nhân",
+  "name": "Thời khóa biểu Lần 5 Áp dụng từ ngày 01/12/2026",
+  "short_name": "Thời khóa biểu Lần 5 Áp dụng từ ngày 01/12/2026",
+  "description": "Áp dụng từ ngày 01/12/2026",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#1e40af",
-  "theme_color": "#1e40af",
+  "background_color": "#0e3b7a",
+  "theme_color": "#0e3b7a",
   "orientation": "portrait",
   "icons": [
     {
