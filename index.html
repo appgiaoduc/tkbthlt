@@ -91,37 +91,25 @@
       margin-top: 12px; font-size: 12.5px; color: rgba(226, 232, 240, 0.85);
       font-weight: 500; letter-spacing: 0.2px;
     }
+    .splash-credit {
+      position: absolute;
+      bottom: 22px;
+      left: 16px;
+      right: 16px;
+      z-index: 1;
+      text-align: center;
+      font-size: 12px;
+      line-height: 1.5;
+      color: rgba(241, 245, 249, 0.78);
+    }
+    .splash-credit span {
+      color: var(--gold);
+      font-weight: 600;
+    }
     #loader.hidden {
       opacity: 0; visibility: hidden; transform: scale(1.02); pointer-events: none;
     }
-    iframe {
-      width: 100%;
-      height: calc(100% - 42px);
-      border: none;
-      display: block;
-    }
-    .site-footer {
-      position: fixed;
-      left: 0;
-      right: 0;
-      bottom: 0;
-      height: 42px;
-      background: #071b3a;
-      color: #e2e8f0;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      font-size: 11.5px;
-      line-height: 1.3;
-      padding: 4px 12px;
-      z-index: 50;
-      border-top: 1px solid rgba(255, 255, 255, 0.12);
-    }
-    .site-footer a {
-      color: var(--gold);
-      text-decoration: none;
-    }
+    iframe { width: 100%; height: 100%; border: none; display: block; }
   </style>
 </head>
 <body>
@@ -136,16 +124,13 @@
       <div class="progress-track"><div class="progress-bar"></div></div>
       <div class="loading-text">Đang khởi tạo không gian làm việc...</div>
     </div>
+    <div class="splash-credit">
+      Xây dựng phát triển ứng dụng<br>
+      <span>nguyenanhthuan2@gmail.com</span>
+    </div>
   </div>
 
   <iframe id="app-iframe" src="https://script.google.com/macros/s/AKfycbyauSsir_WeuIbwi7wc-gmlfU24GCwYpAQ-kvPrp1nB134b7aHRS5fxde0Vm9W4kfjfgQ/exec" allow="fullscreen" loading="eager" onload="hideLoader()"></iframe>
-
-  <footer class="site-footer">
-    <div>
-      Xây dựng phát triển ứng dụng<br>
-      <a href="mailto:nguyenanhthuan2@gmail.com">nguyenanhthuan2@gmail.com</a>
-    </div>
-  </footer>
 
   <script>
     (function() {
